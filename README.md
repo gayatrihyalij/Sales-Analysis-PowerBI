@@ -4,7 +4,7 @@
 
 This project is an interactive Sales Analysis Dashboard developed using Microsoft Power BI. It provides insights into sales performance, customer behaviour, product performance, and profitability through interactive visualizations.
 
-The dashboard helps understand business performance and supports data-driven decision-making.
+The dashboard helps analyze business performance and supports data-driven decision-making.
 
 ## 📂 Dashboard Pages
 
@@ -59,13 +59,13 @@ The dashboard helps understand business performance and supports data-driven dec
 
 ## 📸 Dashboard Screenshots
 
-### Overview Dashboard
+### 1. Overview Dashboard
 ![Overview Dashboard](Screenshots/Overview_Dashboard.png)
 
-### Customer Insights Dashboard
+### 2. Customer Insights Dashboard
 ![Customer Insights](Screenshots/Customer_Insights.png)
 
-### Product Insights Dashboard
+### 3. Product Insights Dashboard
 ![Product Insights](Screenshots/Product_Insights.png)
 
 ## 📁 Project File
@@ -76,8 +76,10 @@ Open the PBIX file using Microsoft Power BI Desktop to explore the dashboards.
 
 ## 👩‍💻 About This Project
 
-This project is part of my learning journey in Data Analytics and Business Intelligence. It helped me improve my practical understanding of Power BI, dashboard development, and business data analysis.
+This project is part of my learning journey in Data Analytics and Business Intelligence. It helped me improve my practical understanding of Power BI, dashboard development, data visualization, and business analysis.
 
 **Feedback and suggestions are welcome!**
 
-#PowerBI #DataAnalytics #SalesAnalysis #BusinessIntelligence
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
